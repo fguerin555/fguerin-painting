@@ -50,6 +50,11 @@ import imag39 from "../../assets/Ceramique/ceramique39.png";
 import imag40 from "../../assets/Ceramique/ceramique40.png";
 import imag41 from "../../assets/Ceramique/ceramique41.png";
 import imag42 from "../../assets/Ceramique/ceramique42.png";
+import imag43 from "../../assets/Ceramique/ceramique43.png";
+import imag44 from "../../assets/Ceramique/ceramique44.png";
+import imag45 from "../../assets/Ceramique/ceramique45.png";
+import imag46 from "../../assets/Ceramique/ceramique46.png";
+
 const Ceramique = () => {
   return (
     <div>
@@ -303,6 +308,7 @@ const Ceramique = () => {
           <img src={imag29} alt="Visitors numero 29" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°29 - Chocolat</p>
@@ -311,6 +317,7 @@ const Ceramique = () => {
           <img src={imag30} alt="Visitors numero 30" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°30 - Seven</p>
@@ -319,6 +326,7 @@ const Ceramique = () => {
           <img src={imag31} alt="Visitors numero 31" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°31 - Five</p>
@@ -327,6 +335,7 @@ const Ceramique = () => {
           <img src={imag32} alt="Visitors numero 32" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°32 - Atlas</p>
@@ -335,6 +344,7 @@ const Ceramique = () => {
           <img src={imag33} alt="Visitors numero 33" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°33 - Otto</p>
@@ -343,6 +353,7 @@ const Ceramique = () => {
           <img src={imag34} alt="Visitors numero 34" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°34 - Void</p>
@@ -351,6 +362,7 @@ const Ceramique = () => {
           <img src={imag35} alt="Visitors numero 35" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°35 - You know</p>
@@ -359,6 +371,7 @@ const Ceramique = () => {
           <img src={imag36} alt="Visitors numero 36" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°36 - Déchiré</p>
@@ -367,6 +380,7 @@ const Ceramique = () => {
           <img src={imag37} alt="Visitors numero 37" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°37 - Gaming</p>
@@ -375,6 +389,7 @@ const Ceramique = () => {
           <img src={imag38} alt="Visitors numero 38" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°38 - Visitor</p>
@@ -383,6 +398,7 @@ const Ceramique = () => {
           <img src={imag39} alt="Visitors numero 39" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
         </div>
+
         <div className={styles.nom}>
           {" "}
           <p>Totem n°39 - Speaking</p>
@@ -395,6 +411,7 @@ const Ceramique = () => {
           {" "}
           <p>Totem n°40 - Baby One</p>
         </div>
+
         <div className={styles.Image}>
           <img src={imag41} alt="Visitors numero 41" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
@@ -403,6 +420,7 @@ const Ceramique = () => {
           {" "}
           <p>Totem n°41 - Baby two</p>
         </div>
+
         <div className={styles.Image}>
           <img src={imag42} alt="Visitors numero 42" />
           <p className={styles.transparentText}> ©Frédéric Guérin</p>
@@ -410,6 +428,42 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p>Totem n°42 - Pet</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag43} alt="Visitors numero 43" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°43 - Doctor</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag44} alt="Visitors numero 44" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°44 - The manna</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag45} alt="Visitors numero 45" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°45 - Touché.e</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag46} alt="Visitors numero 46" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°46 - Coffee</p>
         </div>
       </div>
 
