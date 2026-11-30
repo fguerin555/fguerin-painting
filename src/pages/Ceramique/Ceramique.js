@@ -54,6 +54,10 @@ import imag43 from "../../assets/Ceramique/ceramique43.png";
 import imag44 from "../../assets/Ceramique/ceramique44.png";
 import imag45 from "../../assets/Ceramique/ceramique45.png";
 import imag46 from "../../assets/Ceramique/ceramique46.png";
+import imag47 from "../../assets/Ceramique/ceramique47.png";
+import imag48 from "../../assets/Ceramique/ceramique48.png";
+import imag49 from "../../assets/Ceramique/ceramique49.png";
+import imag50 from "../../assets/Ceramique/ceramique50.png";
 
 const Ceramique = () => {
   return (
@@ -464,6 +468,42 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p>Totem n°46 - Coffee</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag47} alt="Visitors numero 47" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°47 - Call me</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag48} alt="Visitors numero 48" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°48 - Juggle</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag49} alt="Visitors numero 49" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°49 - waiting for a star</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag50} alt="Visitors numero 50" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°50 - Dont't worry</p>
         </div>
       </div>
 
