@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/fguerin-painting/static/css/main.b79ae9fd.css",
+    "main.css": "/fguerin-painting/static/css/main.9b350b39.css",
     "main.js": "/fguerin-painting/static/js/main.a4c326b9.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/ceramique1.png": "/fguerin-painting/static/media/ceramique1.b8d9716da86a0a26ab25.png",
@@ -251,11 +251,11 @@
     "static/media/JosefinSans-Medium.ttf": "/fguerin-painting/static/media/JosefinSans-Medium.45a5738c27c1bbbecc0c.ttf",
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
-    "main.b79ae9fd.css.map": "/fguerin-painting/static/css/main.b79ae9fd.css.map",
+    "main.9b350b39.css.map": "/fguerin-painting/static/css/main.9b350b39.css.map",
     "main.a4c326b9.js.map": "/fguerin-painting/static/js/main.a4c326b9.js.map"
   },
   "entrypoints": [
-    "static/css/main.b79ae9fd.css",
+    "static/css/main.9b350b39.css",
     "static/js/main.a4c326b9.js"
   ]
 }
