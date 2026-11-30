@@ -1,6 +1,6 @@
 .scrollBtn {
   position: fixed;
-  bottom: 75px;
+  bottom: 500px;
   right: 6px;
   z-index: 1000;
   width: 40px;
