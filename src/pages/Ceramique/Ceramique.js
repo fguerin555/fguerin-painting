@@ -503,10 +503,14 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°50 - Dont't worry</p>
+          <p>Totem n°50 - Don't worry</p>
         </div>
       </div>
-
+      <div className={styles.WorksButtonAlum}>
+        <Link to="/Visitors">
+          <button>To Aluminiums collection</button>
+        </Link>
+      </div>
       <div>
         <ScrollToTop />
         <BackButton />

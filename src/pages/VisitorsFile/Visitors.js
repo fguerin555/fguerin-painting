@@ -8,6 +8,7 @@ import BeforeFooter from "../../components/BeforeFooter";
 import StepByStepUp from "../../components/StepByStepUp";
 import StepByStepDown from "../../components/StepByStepDown";
 import ScrollToEnd from "../../components/ScrollToEnd";
+
 import imag1 from "../../assets/Visitors-img/visitor 1.jpg";
 import imag2 from "../../assets/Visitors-img/visitor 2.jpg";
 import imag3 from "../../assets/Visitors-img/visitor 3.jpg";
@@ -1062,7 +1063,6 @@ const Visitors = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          git ad
           <p>n°101 - In the green</p>
         </div>
 
@@ -1155,6 +1155,11 @@ const Visitors = () => {
           {" "}
           <p>n°111 - Quantum</p>
         </div>
+      </div>
+      <div className={styles.WorksButtonCera}>
+        <Link to="/Ceramique">
+          <button>To Ceramics collection</button>
+        </Link>
       </div>
 
       <div>

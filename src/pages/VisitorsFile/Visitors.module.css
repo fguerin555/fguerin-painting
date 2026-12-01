@@ -88,6 +88,31 @@
   margin-bottom: 85px;
   margin-top: 1%;
 }
+.WorksButtonCera {
+  display: flex;
+  justify-content: flex-end; /* ou center pour le centrer */
+  padding: 20px;
+}
+
+.WorksButtonCera button {
+  display: flex;
+  align-items: center;
+  color: rgba(139, 117, 27, 0.601);
+  background-color: rgba(149, 165, 178, 0.574);
+  border-radius: 5px;
+  font-size: 20px;
+  border: solid 2px #94e2ec;
+}
+
+.WorksButtonCera a {
+  text-decoration: none;
+}
+
+.WorksButtonCera button:hover {
+  color: #94e2ec;
+  cursor: pointer;
+}
+
 @media (max-width: 1224px) {
   .ImagesContainer .Image p {
     font-size: 25px;

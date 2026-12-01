@@ -85,6 +85,35 @@
   margin-bottom: 40px;
   margin-top: 1px;
 }
+.WorksButtonAlum {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* Aligne le bouton à droite comme sur la capture */
+  padding: 0 20px 14px 20px; /* Espace à droite et au-dessus du bandeau du bas */
+  box-sizing: border-box;
+}
+
+.WorksButtonAlum a {
+  text-decoration: none;
+}
+
+.WorksButtonAlum button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  color: rgba(139, 117, 27, 0.75);
+  background-color: rgba(149, 165, 178, 0.574);
+  border-radius: 5px;
+  font-size: 20px;
+  border: solid 2px #94e2ec;
+}
+
+.WorksButtonAlum button:hover {
+  color: #94e2ec;
+  cursor: pointer;
+}
+
 @media (max-width: 1224px) {
   .ImagesContainer .Image p {
     font-size: 25px;
