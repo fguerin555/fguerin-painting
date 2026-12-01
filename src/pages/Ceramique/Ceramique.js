@@ -58,6 +58,7 @@ import imag47 from "../../assets/Ceramique/ceramique47.png";
 import imag48 from "../../assets/Ceramique/ceramique48.png";
 import imag49 from "../../assets/Ceramique/ceramique49.png";
 import imag50 from "../../assets/Ceramique/ceramique50.png";
+import imag51 from "../../assets/Ceramique/ceramique51.png";
 
 const Ceramique = () => {
   return (
@@ -505,7 +506,17 @@ const Ceramique = () => {
           {" "}
           <p>Totem n°50 - Don't worry</p>
         </div>
+
+        <div className={styles.Image}>
+          <img src={imag51} alt="Visitors numero 51" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°51 - Golden</p>
+        </div>
       </div>
+
       <div className={styles.WorksButtonAlum}>
         <Link to="/Visitors">
           <button>To Aluminiums collection</button>
