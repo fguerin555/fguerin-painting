@@ -35,8 +35,8 @@ const ItalianoVisitors = () => {
           <div>
             <p>
               Fase 1: completata, consiste nella realizzazione grafica digitale
-              in piano dei 111 Totem. Stampabili su aluminio. tiratura massima 6
-              esemplari.
+              in piano dei 111 Totem. Stampabili su aluminio. (135x76cm)
+              tiratura massima 6 esemplari.
             </p>
             <div className={styles.WorksButton}>
               <Link to="/Visitors">

@@ -17,7 +17,7 @@ const Navbar = () => {
           <Link to="/Museo">Museo Infinito</Link>
         </li>
         <li>
-          <Link to="/EnglishVisitors">Totems</Link>
+          <Link to="/EnglishVisitors">111 Totems</Link>
         </li>
       </ul>
     </nav>

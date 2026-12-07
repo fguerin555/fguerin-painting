@@ -35,7 +35,8 @@ const FrancaisVisitors = () => {
           <div>
             <p>
               Phase 1: Réalisation numérique graphique à plat des 111 Totems.
-              Imprimables sur aluminium. tirage limité à 6 exemplaires.
+              Imprimables sur aluminium (135x76cm). tirage limité à 6
+              exemplaires.
             </p>
             <div className={styles.WorksButton}>
               <Link to="/Visitors">

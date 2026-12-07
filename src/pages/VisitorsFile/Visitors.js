@@ -1135,7 +1135,7 @@ const Visitors = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>n°109 - Fabric</p>
+          <p>n°109 - Holly fabric</p>
         </div>
 
         <div className={styles.Image}>

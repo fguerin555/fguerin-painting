@@ -39,7 +39,7 @@ const EnglishVisitors = () => {
           <div>
             <p>
               Phase 1: completed, digital flat graphic of 111 totems. Printable
-              on aluminum; Limited edition of 6 copies.
+              on aluminum 135x76cm; Limited edition of 6 copies.
             </p>
             <div className={styles.WorksButton}>
               <Link to="/Visitors">
