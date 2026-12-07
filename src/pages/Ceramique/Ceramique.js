@@ -59,6 +59,8 @@ import imag48 from "../../assets/Ceramique/ceramique48.jpg";
 import imag49 from "../../assets/Ceramique/ceramique49.jpg";
 import imag50 from "../../assets/Ceramique/ceramique50.jpg";
 import imag51 from "../../assets/Ceramique/ceramique51.jpg";
+import imag52 from "../../assets/Ceramique/ceramique52.jpg";
+import imag53 from "../../assets/Ceramique/ceramique53.jpg";
 
 const Ceramique = () => {
   return (
@@ -514,6 +516,24 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p>Totem n°51 - Golden</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag52} alt="Visitors numero 52" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°52 - So what?!</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag53} alt="Visitors numero 53" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°53 - Right</p>
         </div>
       </div>
 
