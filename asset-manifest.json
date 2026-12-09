@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.b911d1e1.js",
+    "main.js": "/fguerin-painting/static/js/main.8837c692.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -149,6 +149,7 @@
     "static/media/ceramique1.jpg": "/fguerin-painting/static/media/ceramique1.8deb3d6b5a54eee47b49.jpg",
     "static/media/ceramique35.jpg": "/fguerin-painting/static/media/ceramique35.1761e861a8a20fb3743a.jpg",
     "static/media/UndertheFertileMoon.jpg": "/fguerin-painting/static/media/UndertheFertileMoon.44cb4b713a72c90ed9d3.jpg",
+    "static/media/ceramique57.jpg": "/fguerin-painting/static/media/ceramique57.b3fba5b06bb8acba6d9a.jpg",
     "static/media/ceramique40.jpg": "/fguerin-painting/static/media/ceramique40.3d0dc36994ff93a3326c.jpg",
     "static/media/visitor 77.jpg": "/fguerin-painting/static/media/visitor 77.722bcbe6cea224996d4e.jpg",
     "static/media/Jaune.jpg": "/fguerin-painting/static/media/Jaune.9c08216f15bfe088aefb.jpg",
@@ -156,6 +157,7 @@
     "static/media/PoetaTwo.jpg": "/fguerin-painting/static/media/PoetaTwo.55e12300f6e33d365061.jpg",
     "static/media/GardenTwo.jpg": "/fguerin-painting/static/media/GardenTwo.718432f246dfb34b9fc9.jpg",
     "static/media/ceramique41.jpg": "/fguerin-painting/static/media/ceramique41.98faba237c8359ef8126.jpg",
+    "static/media/ceramique58.jpg": "/fguerin-painting/static/media/ceramique58.e85e28b9247406677fd0.jpg",
     "static/media/ceramique51.jpg": "/fguerin-painting/static/media/ceramique51.6454dab3c0b189cad4e5.jpg",
     "static/media/ceramique53.jpg": "/fguerin-painting/static/media/ceramique53.a94c22da4632942930a1.jpg",
     "static/media/NuoveStagione.jpg": "/fguerin-painting/static/media/NuoveStagione.4a020dbbcb507a2f1f25.jpg",
@@ -262,10 +264,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.b911d1e1.js.map": "/fguerin-painting/static/js/main.b911d1e1.js.map"
+    "main.8837c692.js.map": "/fguerin-painting/static/js/main.8837c692.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.b911d1e1.js"
+    "static/js/main.8837c692.js"
   ]
 }
