@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.203a8b2d.js",
+    "main.js": "/fguerin-painting/static/js/main.5f0a4ede.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -133,6 +133,7 @@
     "static/media/Plus.jpg": "/fguerin-painting/static/media/Plus.a32da4c5590ad3368e7e.jpg",
     "static/media/Roses.jpg": "/fguerin-painting/static/media/Roses.f84691df7d07ce296317.jpg",
     "static/media/ceramique60.jpg": "/fguerin-painting/static/media/ceramique60.43b3b737ae23ea7e05d3.jpg",
+    "static/media/ceramique70.jpg": "/fguerin-painting/static/media/ceramique70.ccfb381bb93ef6702dae.jpg",
     "static/media/Grimoire.jpg": "/fguerin-painting/static/media/Grimoire.6a1f3e5f722b5c6c81f0.jpg",
     "static/media/DeiDellaGuerra.jpg": "/fguerin-painting/static/media/DeiDellaGuerra.a8deded53a48f657e3bf.jpg",
     "static/media/Iron.jpg": "/fguerin-painting/static/media/Iron.5a302798f43b34ff2adc.jpg",
@@ -147,7 +148,9 @@
     "static/media/ceramique25.jpg": "/fguerin-painting/static/media/ceramique25.4660d54b26a92041db89.jpg",
     "static/media/LaBrace.jpg": "/fguerin-painting/static/media/LaBrace.445d682f902cc8f7a0bb.jpg",
     "static/media/Our Lady of the Roses.jpg": "/fguerin-painting/static/media/Our Lady of the Roses.d3fc4f8a015767bd72b0.jpg",
+    "static/media/ceramique66.jpg": "/fguerin-painting/static/media/ceramique66.2110ca40a4c040cc2c35.jpg",
     "static/media/NozzeBarbariche.jpg": "/fguerin-painting/static/media/NozzeBarbariche.c09a00b47c6d6a0effcf.jpg",
+    "static/media/ceramique68.jpg": "/fguerin-painting/static/media/ceramique68.61eabb30f6aa2cff9a9f.jpg",
     "static/media/ceramique49.jpg": "/fguerin-painting/static/media/ceramique49.054097c08f52323b73be.jpg",
     "static/media/ceramique1.jpg": "/fguerin-painting/static/media/ceramique1.8deb3d6b5a54eee47b49.jpg",
     "static/media/ceramique35.jpg": "/fguerin-painting/static/media/ceramique35.1761e861a8a20fb3743a.jpg",
@@ -169,6 +172,7 @@
     "static/media/TheFish.jpg": "/fguerin-painting/static/media/TheFish.c99457ddfb4dbb2822c3.jpg",
     "static/media/ceramique31.jpg": "/fguerin-painting/static/media/ceramique31.870a94028f63bec1a3c2.jpg",
     "static/media/LaCenere.jpg": "/fguerin-painting/static/media/LaCenere.5ff6be0fb73456170638.jpg",
+    "static/media/ceramique69.jpg": "/fguerin-painting/static/media/ceramique69.7a7721fe44d069ee084d.jpg",
     "static/media/ceramique61.jpg": "/fguerin-painting/static/media/ceramique61.c5623833d7d16e049bd3.jpg",
     "static/media/Freeze.jpg": "/fguerin-painting/static/media/Freeze.1f0b5c2c945e2a908e1f.jpg",
     "static/media/Arca.jpg": "/fguerin-painting/static/media/Arca.06a662d233e5e559ea5a.jpg",
@@ -189,6 +193,7 @@
     "static/media/ceramique56.jpg": "/fguerin-painting/static/media/ceramique56.ac08bd70659c8366c8a6.jpg",
     "static/media/LeTempsdesTambours.jpg": "/fguerin-painting/static/media/LeTempsdesTambours.9124e9b98b9f323fc8b4.jpg",
     "static/media/ceramique15.jpg": "/fguerin-painting/static/media/ceramique15.7a4e71dc28906738f55a.jpg",
+    "static/media/ceramique67.jpg": "/fguerin-painting/static/media/ceramique67.dcbd98ba2231def53576.jpg",
     "static/media/LaNotteBianca.jpg": "/fguerin-painting/static/media/LaNotteBianca.653c8a6345b1d81257e0.jpg",
     "static/media/ceramique28.jpg": "/fguerin-painting/static/media/ceramique28.1356507a623da3c331df.jpg",
     "static/media/ceramique7.jpg": "/fguerin-painting/static/media/ceramique7.7a01a0abcb5203d34fc5.jpg",
@@ -271,10 +276,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.203a8b2d.js.map": "/fguerin-painting/static/js/main.203a8b2d.js.map"
+    "main.5f0a4ede.js.map": "/fguerin-painting/static/js/main.5f0a4ede.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.203a8b2d.js"
+    "static/js/main.5f0a4ede.js"
   ]
 }
