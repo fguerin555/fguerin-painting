@@ -73,6 +73,11 @@ import imag62 from "../../assets/Ceramique/ceramique62.jpg";
 import imag63 from "../../assets/Ceramique/ceramique63.jpg";
 import imag64 from "../../assets/Ceramique/ceramique64.jpg";
 import imag65 from "../../assets/Ceramique/ceramique65.jpg";
+import imag66 from "../../assets/Ceramique/ceramique66.jpg";
+import imag67 from "../../assets/Ceramique/ceramique67.jpg";
+import imag68 from "../../assets/Ceramique/ceramique68.jpg";
+import imag69 from "../../assets/Ceramique/ceramique69.jpg";
+import imag70 from "../../assets/Ceramique/ceramique70.jpg";
 
 const Ceramique = () => {
   return (
@@ -654,6 +659,51 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p>Totem n°65 - Papessa</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag66} alt="Visitors numero 66" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°66 - Guru mood</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag67} alt="Visitors numero 67" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°67 - Prince Kamae</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag68} alt="Visitors numero 68" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°68 - Narcissus</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag69} alt="Visitors numero 69" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°69 - Warning</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag70} alt="Visitors numero 70" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°70 - Bad boy</p>
         </div>
       </div>
 
