@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.5f0a4ede.js",
+    "main.js": "/fguerin-painting/static/js/main.02b4aaa3.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -134,6 +134,7 @@
     "static/media/Roses.jpg": "/fguerin-painting/static/media/Roses.f84691df7d07ce296317.jpg",
     "static/media/ceramique60.jpg": "/fguerin-painting/static/media/ceramique60.43b3b737ae23ea7e05d3.jpg",
     "static/media/ceramique70.jpg": "/fguerin-painting/static/media/ceramique70.ccfb381bb93ef6702dae.jpg",
+    "static/media/ceramique71.jpg": "/fguerin-painting/static/media/ceramique71.1264f743f950c9727995.jpg",
     "static/media/Grimoire.jpg": "/fguerin-painting/static/media/Grimoire.6a1f3e5f722b5c6c81f0.jpg",
     "static/media/DeiDellaGuerra.jpg": "/fguerin-painting/static/media/DeiDellaGuerra.a8deded53a48f657e3bf.jpg",
     "static/media/Iron.jpg": "/fguerin-painting/static/media/Iron.5a302798f43b34ff2adc.jpg",
@@ -276,10 +277,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.5f0a4ede.js.map": "/fguerin-painting/static/js/main.5f0a4ede.js.map"
+    "main.02b4aaa3.js.map": "/fguerin-painting/static/js/main.02b4aaa3.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.5f0a4ede.js"
+    "static/js/main.02b4aaa3.js"
   ]
 }
