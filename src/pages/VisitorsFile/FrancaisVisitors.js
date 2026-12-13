@@ -81,8 +81,6 @@ const FrancaisVisitors = () => {
               naturelle de l’oeuvre totale conçue avec frénésie et constance.
             </p>
 
-            <p>Frédéric Guérin Novembre 2026</p>
-
             <p> Frédéric Guérin</p>
           </div>
         </div>
