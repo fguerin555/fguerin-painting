@@ -81,6 +81,9 @@ import imag70 from "../../assets/Ceramique/ceramique70.jpg";
 import imag71 from "../../assets/Ceramique/ceramique71.jpg";
 import imag72 from "../../assets/Ceramique/ceramique72.jpg";
 import imag73 from "../../assets/Ceramique/ceramique73.jpg";
+import imag74 from "../../assets/Ceramique/ceramique74.jpg";
+import imag75 from "../../assets/Ceramique/ceramique75.jpg";
+import imag76 from "../../assets/Ceramique/ceramique76.jpg";
 const Ceramique = () => {
   return (
     <div>
@@ -516,7 +519,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°49 - waiting for a star</p>
+          <p>Totem n°49 - Waiting for a star</p>
         </div>
 
         <div className={styles.Image}>
@@ -561,7 +564,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°54 - Elevationt</p>
+          <p>Totem n°54 - Elevation</p>
         </div>
 
         <div className={styles.Image}>
@@ -733,6 +736,33 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p>Totem n°73 - White angel</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag74} alt="Visitors numero 74" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°74 - Sugar blue</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag75} alt="Visitors numero 75" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°75 - Ananine</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag76} alt="Visitors numero 76" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p>Totem n°76 - Yeti mood</p>
         </div>
       </div>
 
