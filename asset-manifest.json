@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.167e8247.js",
+    "main.js": "/fguerin-painting/static/js/main.2b1c38dc.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -155,6 +155,7 @@
     "static/media/ceramique49.jpg": "/fguerin-painting/static/media/ceramique49.054097c08f52323b73be.jpg",
     "static/media/ceramique54.jpg": "/fguerin-painting/static/media/ceramique54.741a35f355775127909e.jpg",
     "static/media/ceramique1.jpg": "/fguerin-painting/static/media/ceramique1.8deb3d6b5a54eee47b49.jpg",
+    "static/media/ceramique79.jpg": "/fguerin-painting/static/media/ceramique79.d444f7ab9937ae074954.jpg",
     "static/media/ceramique35.jpg": "/fguerin-painting/static/media/ceramique35.1761e861a8a20fb3743a.jpg",
     "static/media/ceramique75.jpg": "/fguerin-painting/static/media/ceramique75.781dc865ec35297d2ba2.jpg",
     "static/media/UndertheFertileMoon.jpg": "/fguerin-painting/static/media/UndertheFertileMoon.44cb4b713a72c90ed9d3.jpg",
@@ -211,6 +212,7 @@
     "static/media/LaVitadiLoulou.jpg": "/fguerin-painting/static/media/LaVitadiLoulou.62c540888b3aeb064400.jpg",
     "static/media/ceramique38.jpg": "/fguerin-painting/static/media/ceramique38.3db700cfb7102e4ad8f4.jpg",
     "static/media/ceramique4.jpg": "/fguerin-painting/static/media/ceramique4.236725fd8fc007a7f0c5.jpg",
+    "static/media/ceramique80.jpg": "/fguerin-painting/static/media/ceramique80.4f74adb7ebfe3e915248.jpg",
     "static/media/ceramique22.jpg": "/fguerin-painting/static/media/ceramique22.d8065eed182668e6b86b.jpg",
     "static/media/ceramique45.jpg": "/fguerin-painting/static/media/ceramique45.e6dbf4cee00cc2f2eb94.jpg",
     "static/media/ceramique18.jpg": "/fguerin-painting/static/media/ceramique18.fde02b03c8c2478aee06.jpg",
@@ -226,6 +228,7 @@
     "static/media/ceramique17.jpg": "/fguerin-painting/static/media/ceramique17.3117063193ddb396556a.jpg",
     "static/media/ceramique5.jpg": "/fguerin-painting/static/media/ceramique5.459f3b537015c467dd4f.jpg",
     "static/media/ceramique27.jpg": "/fguerin-painting/static/media/ceramique27.6f5123d3b383eeb0cd14.jpg",
+    "static/media/ceramique78.jpg": "/fguerin-painting/static/media/ceramique78.60118357a9373301518c.jpg",
     "static/media/FiumeDelleVanita.jpg": "/fguerin-painting/static/media/FiumeDelleVanita.963258c45ae402d20f0c.jpg",
     "static/media/ceramique20.jpg": "/fguerin-painting/static/media/ceramique20.7971d1e8898f0f21ce19.jpg",
     "static/media/ceramique10.jpg": "/fguerin-painting/static/media/ceramique10.dcef4e07e3812a8af9e3.jpg",
@@ -283,10 +286,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.167e8247.js.map": "/fguerin-painting/static/js/main.167e8247.js.map"
+    "main.2b1c38dc.js.map": "/fguerin-painting/static/js/main.2b1c38dc.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.167e8247.js"
+    "static/js/main.2b1c38dc.js"
   ]
 }
