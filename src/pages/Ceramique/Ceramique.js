@@ -88,6 +88,8 @@ import imag77 from "../../assets/Ceramique/ceramique77.jpg";
 import imag78 from "../../assets/Ceramique/ceramique78.jpg";
 import imag79 from "../../assets/Ceramique/ceramique79.jpg";
 import imag80 from "../../assets/Ceramique/ceramique80.jpg";
+import imag81 from "../../assets/Ceramique/ceramique81.jpg";
+import imag82 from "../../assets/Ceramique/ceramique82.jpg";
 const Ceramique = () => {
   return (
     <div>
@@ -803,6 +805,24 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p> n°80 - Blue fair</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag81} alt="Visitors numero 81" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°81 - Cocaine mood</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag82} alt="Visitors numero 82" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°82 - X dimension</p>
         </div>
       </div>
 
