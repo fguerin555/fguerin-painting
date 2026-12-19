@@ -85,6 +85,9 @@ import imag74 from "../../assets/Ceramique/ceramique74.jpg";
 import imag75 from "../../assets/Ceramique/ceramique75.jpg";
 import imag76 from "../../assets/Ceramique/ceramique76.jpg";
 import imag77 from "../../assets/Ceramique/ceramique77.jpg";
+import imag78 from "../../assets/Ceramique/ceramique78.jpg";
+import imag79 from "../../assets/Ceramique/ceramique79.jpg";
+import imag80 from "../../assets/Ceramique/ceramique80.jpg";
 const Ceramique = () => {
   return (
     <div>
@@ -116,7 +119,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°1 - Ancestral</p>
+          <p> n°1 - Ancestral</p>
         </div>
         <div className={styles.Image}>
           <img src={imag2} alt="Visitors numero 2" />
@@ -124,7 +127,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°2 - C'est comme ça</p>
+          <p> n°2 - C'est comme ça</p>
         </div>
         <div className={styles.Image}>
           <img src={imag3} alt="Visitors numero 3" />
@@ -132,7 +135,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°3 -Alive</p>
+          <p> n°3 -Alive</p>
         </div>
         <div className={styles.Image}>
           <img src={imag4} alt="Visitors numero 4" />
@@ -140,7 +143,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°4 - Magari</p>
+          <p> n°4 - Magari</p>
         </div>
         <div className={styles.Image}>
           <img src={imag5} alt="Visitors numero 5" />
@@ -148,7 +151,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°5 - Stand</p>
+          <p> n°5 - Stand</p>
         </div>
         <div className={styles.Image}>
           <img src={imag6} alt="Visitors numero 6" />
@@ -156,7 +159,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°6 - Ready for the manna</p>
+          <p> n°6 - Ready for the manna</p>
         </div>
         <div className={styles.Image}>
           <img src={imag7} alt="Visitors numero 7" />
@@ -164,7 +167,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°7 - Pick up a signal</p>
+          <p> n°7 - Pick up a signal</p>
         </div>
         <div className={styles.Image}>
           <img src={imag8} alt="Visitors numero 8" />
@@ -172,7 +175,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°8 - Awake</p>
+          <p> n°8 - Awake</p>
         </div>
         <div className={styles.Image}>
           <img src={imag9} alt="Visitors numero 9" />
@@ -180,7 +183,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°9 - Grandmaster</p>
+          <p> n°9 - Grandmaster</p>
         </div>
         <div className={styles.Image}>
           <img src={imag10} alt="Visitors numero 10" />
@@ -188,7 +191,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°10 - NPS Shamana</p>
+          <p> n°10 - NPS Shamana</p>
         </div>
         <div className={styles.Image}>
           <img src={imag11} alt="Visitors numero 11" />
@@ -196,7 +199,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°11 - Funky</p>
+          <p> n°11 - Funky</p>
         </div>
         <div className={styles.Image}>
           <img src={imag12} alt="Visitors numero 12" />
@@ -204,7 +207,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°12 - Desou Dance</p>
+          <p> n°12 - Desou Dance</p>
         </div>
         <div className={styles.Image}>
           <img src={imag13} alt="Visitors numero 13" />
@@ -212,7 +215,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°13 - Ambra</p>
+          <p> n°13 - Ambra</p>
         </div>
         <div className={styles.Image}>
           <img src={imag14} alt="Visitors numero 14" />
@@ -220,7 +223,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°14 - Bip!</p>
+          <p> n°14 - Bip!</p>
         </div>
         <div className={styles.Image}>
           <img src={imag15} alt="Visitors numero 15" />
@@ -228,7 +231,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°15 - Shakkra</p>
+          <p> n°15 - Shakkra</p>
         </div>
         <div className={styles.Image}>
           <img src={imag16} alt="Visitors numero 16" />
@@ -236,7 +239,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°16 - Don't shoot!</p>
+          <p> n°16 - Don't shoot!</p>
         </div>
         <div className={styles.Image}>
           <img src={imag17} alt="Visitors numero 17" />
@@ -244,7 +247,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°17 - Mask</p>
+          <p> n°17 - Mask</p>
         </div>
         <div className={styles.Image}>
           <img src={imag18} alt="Visitors numero 18" />
@@ -252,7 +255,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°18 - Shooted</p>
+          <p> n°18 - Shooted</p>
         </div>
         <div className={styles.Image}>
           <img src={imag19} alt="Visitors numero 19" />
@@ -260,7 +263,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°19 - Choice</p>
+          <p> n°19 - Choice</p>
         </div>
         <div className={styles.Image}>
           <img src={imag20} alt="Visitors numero 20" />
@@ -268,7 +271,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°20 - Futur</p>
+          <p> n°20 - Futur</p>
         </div>
         <div className={styles.Image}>
           <img src={imag21} alt="Visitors numero 21" />
@@ -276,7 +279,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°21 - OK</p>
+          <p> n°21 - OK</p>
         </div>
         <div className={styles.Image}>
           <img src={imag22} alt="Visitors numero 22" />
@@ -284,7 +287,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°22 - Master Kamae</p>
+          <p> n°22 - Master Kamae</p>
         </div>
         <div className={styles.Image}>
           <img src={imag23} alt="Visitors numero 23" />
@@ -292,7 +295,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°23 - Buzz</p>
+          <p> n°23 - Buzz</p>
         </div>
         <div className={styles.Image}>
           <img src={imag24} alt="Visitors numero 24" />
@@ -300,7 +303,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°24 - Green kamae</p>
+          <p> n°24 - Green kamae</p>
         </div>
         <div className={styles.Image}>
           <img src={imag25} alt="Visitors numero 25" />
@@ -308,7 +311,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°25 - Vegan</p>
+          <p> n°25 - Vegan</p>
         </div>
         <div className={styles.Image}>
           <img src={imag26} alt="Visitors numero 26" />
@@ -316,7 +319,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°26 - Ten</p>
+          <p> n°26 - Ten</p>
         </div>
         <div className={styles.Image}>
           <img src={imag27} alt="Visitors numero 27" />
@@ -324,7 +327,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°27 - FeeKat</p>
+          <p> n°27 - FeeKat</p>
         </div>
         <div className={styles.Image}>
           <img src={imag28} alt="Visitors numero 28" />
@@ -332,7 +335,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°28 - La Source</p>
+          <p> n°28 - La Source</p>
         </div>
         <div className={styles.Image}>
           <img src={imag29} alt="Visitors numero 29" />
@@ -341,7 +344,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°29 - Chocolat</p>
+          <p> n°29 - Chocolat</p>
         </div>
         <div className={styles.Image}>
           <img src={imag30} alt="Visitors numero 30" />
@@ -350,7 +353,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°30 - Seven</p>
+          <p> n°30 - Seven</p>
         </div>
         <div className={styles.Image}>
           <img src={imag31} alt="Visitors numero 31" />
@@ -359,7 +362,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°31 - Five</p>
+          <p> n°31 - Five</p>
         </div>
         <div className={styles.Image}>
           <img src={imag32} alt="Visitors numero 32" />
@@ -368,7 +371,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°32 - Atlas</p>
+          <p> n°32 - Atlas</p>
         </div>
         <div className={styles.Image}>
           <img src={imag33} alt="Visitors numero 33" />
@@ -377,7 +380,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°33 - Otto</p>
+          <p> n°33 - Otto</p>
         </div>
         <div className={styles.Image}>
           <img src={imag34} alt="Visitors numero 34" />
@@ -386,7 +389,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°34 - Void</p>
+          <p> n°34 - Void</p>
         </div>
         <div className={styles.Image}>
           <img src={imag35} alt="Visitors numero 35" />
@@ -395,7 +398,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°35 - You know</p>
+          <p> n°35 - You know</p>
         </div>
         <div className={styles.Image}>
           <img src={imag36} alt="Visitors numero 36" />
@@ -404,7 +407,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°36 - Déchiré</p>
+          <p> n°36 - Déchiré</p>
         </div>
         <div className={styles.Image}>
           <img src={imag37} alt="Visitors numero 37" />
@@ -413,7 +416,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°37 - Gaming</p>
+          <p> n°37 - Gaming</p>
         </div>
         <div className={styles.Image}>
           <img src={imag38} alt="Visitors numero 38" />
@@ -422,7 +425,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°38 - Visitor</p>
+          <p> n°38 - Visitor</p>
         </div>
         <div className={styles.Image}>
           <img src={imag39} alt="Visitors numero 39" />
@@ -431,7 +434,7 @@ const Ceramique = () => {
 
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°39 - Speaking</p>
+          <p> n°39 - Speaking</p>
         </div>
         <div className={styles.Image}>
           <img src={imag40} alt="Visitors numero 40" />
@@ -439,7 +442,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°40 - Baby One</p>
+          <p> n°40 - Baby One</p>
         </div>
 
         <div className={styles.Image}>
@@ -448,7 +451,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°41 - Baby two</p>
+          <p> n°41 - Baby two</p>
         </div>
 
         <div className={styles.Image}>
@@ -457,7 +460,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°42 - Pet</p>
+          <p> n°42 - Pet</p>
         </div>
 
         <div className={styles.Image}>
@@ -466,7 +469,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°43 - Doctor</p>
+          <p> n°43 - Doctor</p>
         </div>
 
         <div className={styles.Image}>
@@ -475,7 +478,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°44 - The manna</p>
+          <p> n°44 - The manna</p>
         </div>
 
         <div className={styles.Image}>
@@ -484,7 +487,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°45 - Touché.e</p>
+          <p> n°45 - Touché.e</p>
         </div>
 
         <div className={styles.Image}>
@@ -493,7 +496,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°46 - Coffee</p>
+          <p> n°46 - Coffee</p>
         </div>
 
         <div className={styles.Image}>
@@ -502,7 +505,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°47 - Call me</p>
+          <p> n°47 - Call me</p>
         </div>
 
         <div className={styles.Image}>
@@ -511,7 +514,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°48 - Juggle</p>
+          <p> n°48 - Juggle</p>
         </div>
 
         <div className={styles.Image}>
@@ -520,7 +523,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°49 - Waiting for a star</p>
+          <p> n°49 - Waiting for a star</p>
         </div>
 
         <div className={styles.Image}>
@@ -529,7 +532,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°50 - Don't worry</p>
+          <p> n°50 - Don't worry</p>
         </div>
 
         <div className={styles.Image}>
@@ -538,7 +541,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°51 - Golden</p>
+          <p> n°51 - Golden</p>
         </div>
 
         <div className={styles.Image}>
@@ -547,7 +550,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°52 - So what?!</p>
+          <p> n°52 - So what?!</p>
         </div>
 
         <div className={styles.Image}>
@@ -556,7 +559,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°53 - Right</p>
+          <p> n°53 - Right</p>
         </div>
 
         <div className={styles.Image}>
@@ -565,7 +568,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°54 - Elevation</p>
+          <p> n°54 - Elevation</p>
         </div>
 
         <div className={styles.Image}>
@@ -574,7 +577,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°55 - Tripping</p>
+          <p> n°55 - Tripping</p>
         </div>
 
         <div className={styles.Image}>
@@ -583,7 +586,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°56 - Jumping</p>
+          <p> n°56 - Jumping</p>
         </div>
 
         <div className={styles.Image}>
@@ -592,7 +595,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°57 - Praying</p>
+          <p> n°57 - Praying</p>
         </div>
 
         <div className={styles.Image}>
@@ -601,7 +604,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°58 - Looking for</p>
+          <p> n°58 - Looking for</p>
         </div>
 
         <div className={styles.Image}>
@@ -610,7 +613,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°59 - Princess</p>
+          <p> n°59 - Princess</p>
         </div>
 
         <div className={styles.Image}>
@@ -619,7 +622,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°60 - Black knight</p>
+          <p> n°60 - Black knight</p>
         </div>
 
         <div className={styles.Image}>
@@ -628,7 +631,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°61 - Lawyer</p>
+          <p> n°61 - Lawyer</p>
         </div>
 
         <div className={styles.Image}>
@@ -637,7 +640,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°62 - Electra</p>
+          <p> n°62 - Electra</p>
         </div>
 
         <div className={styles.Image}>
@@ -646,7 +649,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°63 - On/Off</p>
+          <p> n°63 - On/Off</p>
         </div>
 
         <div className={styles.Image}>
@@ -655,7 +658,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°64 - Savana</p>
+          <p> n°64 - Savana</p>
         </div>
 
         <div className={styles.Image}>
@@ -664,7 +667,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°65 - Papessa</p>
+          <p> n°65 - Papessa</p>
         </div>
 
         <div className={styles.Image}>
@@ -673,7 +676,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°66 - Guru mood</p>
+          <p> n°66 - Guru mood</p>
         </div>
 
         <div className={styles.Image}>
@@ -682,7 +685,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°67 - Prince Kamae</p>
+          <p> n°67 - Prince Kamae</p>
         </div>
 
         <div className={styles.Image}>
@@ -691,7 +694,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°68 - Narcissus</p>
+          <p> n°68 - Narcissus</p>
         </div>
 
         <div className={styles.Image}>
@@ -700,7 +703,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°69 - Warning</p>
+          <p> n°69 - Warning</p>
         </div>
 
         <div className={styles.Image}>
@@ -709,7 +712,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°70 - Bad boy</p>
+          <p> n°70 - Bad boy</p>
         </div>
 
         <div className={styles.Image}>
@@ -718,7 +721,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°71 - Again!</p>
+          <p> n°71 - Again!</p>
         </div>
 
         <div className={styles.Image}>
@@ -727,7 +730,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°72 - Black angel</p>
+          <p> n°72 - Black angel</p>
         </div>
 
         <div className={styles.Image}>
@@ -736,7 +739,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°73 - White angel</p>
+          <p> n°73 - White angel</p>
         </div>
 
         <div className={styles.Image}>
@@ -745,7 +748,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°74 - Sugar blue</p>
+          <p> n°74 - Sugar blue</p>
         </div>
 
         <div className={styles.Image}>
@@ -754,7 +757,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°75 - Ananine</p>
+          <p> n°75 - Ananine</p>
         </div>
 
         <div className={styles.Image}>
@@ -763,7 +766,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°76 - Yeti mood</p>
+          <p> n°76 - Yeti mood</p>
         </div>
 
         <div className={styles.Image}>
@@ -772,7 +775,34 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>Totem n°77 - Flying</p>
+          <p> n°77 - Flying</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag78} alt="Visitors numero 78" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°78 - Lost</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag79} alt="Visitors numero 79" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°79 - Rebound</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag80} alt="Visitors numero 80" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°80 - Blue fair</p>
         </div>
       </div>
 
