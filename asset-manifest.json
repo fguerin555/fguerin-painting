@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.2b1c38dc.js",
+    "main.js": "/fguerin-painting/static/js/main.3665df4a.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -198,6 +198,7 @@
     "static/media/ArteTwo.jpg": "/fguerin-painting/static/media/ArteTwo.457969c61bd98c7b010c.jpg",
     "static/media/ceramique56.jpg": "/fguerin-painting/static/media/ceramique56.ac08bd70659c8366c8a6.jpg",
     "static/media/LeTempsdesTambours.jpg": "/fguerin-painting/static/media/LeTempsdesTambours.9124e9b98b9f323fc8b4.jpg",
+    "static/media/ceramique82.jpg": "/fguerin-painting/static/media/ceramique82.2eee9ec7da9cf47306bb.jpg",
     "static/media/ceramique15.jpg": "/fguerin-painting/static/media/ceramique15.7a4e71dc28906738f55a.jpg",
     "static/media/ceramique67.jpg": "/fguerin-painting/static/media/ceramique67.dcbd98ba2231def53576.jpg",
     "static/media/LaNotteBianca.jpg": "/fguerin-painting/static/media/LaNotteBianca.653c8a6345b1d81257e0.jpg",
@@ -227,6 +228,7 @@
     "static/media/ceramique30.jpg": "/fguerin-painting/static/media/ceramique30.8160a95916022cbd8a51.jpg",
     "static/media/ceramique17.jpg": "/fguerin-painting/static/media/ceramique17.3117063193ddb396556a.jpg",
     "static/media/ceramique5.jpg": "/fguerin-painting/static/media/ceramique5.459f3b537015c467dd4f.jpg",
+    "static/media/ceramique81.jpg": "/fguerin-painting/static/media/ceramique81.113956b51e8fc7b650e2.jpg",
     "static/media/ceramique27.jpg": "/fguerin-painting/static/media/ceramique27.6f5123d3b383eeb0cd14.jpg",
     "static/media/ceramique78.jpg": "/fguerin-painting/static/media/ceramique78.60118357a9373301518c.jpg",
     "static/media/FiumeDelleVanita.jpg": "/fguerin-painting/static/media/FiumeDelleVanita.963258c45ae402d20f0c.jpg",
@@ -286,10 +288,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.2b1c38dc.js.map": "/fguerin-painting/static/js/main.2b1c38dc.js.map"
+    "main.3665df4a.js.map": "/fguerin-painting/static/js/main.3665df4a.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.2b1c38dc.js"
+    "static/js/main.3665df4a.js"
   ]
 }
