@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.a70c0b75.js",
+    "main.js": "/fguerin-painting/static/js/main.b8849e64.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -294,10 +294,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.a70c0b75.js.map": "/fguerin-painting/static/js/main.a70c0b75.js.map"
+    "main.b8849e64.js.map": "/fguerin-painting/static/js/main.b8849e64.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.a70c0b75.js"
+    "static/js/main.b8849e64.js"
   ]
 }
