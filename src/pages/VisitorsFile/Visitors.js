@@ -1135,7 +1135,7 @@ const Visitors = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>n°109 - Holly fabric</p>
+          <p>n°109 - Holy shroud</p>
         </div>
 
         <div className={styles.Image}>
@@ -1144,7 +1144,7 @@ const Visitors = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p>n°110- Good bye </p>
+          <p>n°110- Bye bye </p>
         </div>
 
         <div className={styles.Image}>
