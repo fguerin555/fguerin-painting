@@ -102,6 +102,7 @@ import imag91 from "../../assets/Ceramique/ceramique91.jpg";
 import imag92 from "../../assets/Ceramique/ceramique92.jpg";
 import imag93 from "../../assets/Ceramique/ceramique93.jpg";
 import imag94 from "../../assets/Ceramique/ceramique94.jpg";
+import imag95 from "../../assets/Ceramique/ceramique95.jpg";
 const Ceramique = () => {
   return (
     <div>
@@ -943,6 +944,15 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p> n°94 - Down</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag95} alt="Visitors numero 95" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°95 - Not spring</p>
         </div>
       </div>
 
