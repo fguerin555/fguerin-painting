@@ -103,6 +103,12 @@ import imag92 from "../../assets/Ceramique/ceramique92.jpg";
 import imag93 from "../../assets/Ceramique/ceramique93.jpg";
 import imag94 from "../../assets/Ceramique/ceramique94.jpg";
 import imag95 from "../../assets/Ceramique/ceramique95.jpg";
+import imag96 from "../../assets/Ceramique/ceramique96.jpg";
+import imag97 from "../../assets/Ceramique/ceramique97.jpg";
+import imag98 from "../../assets/Ceramique/ceramique98.jpg";
+import imag99 from "../../assets/Ceramique/ceramique99.jpg";
+import imag100 from "../../assets/Ceramique/ceramique100.jpg";
+import imag101 from "../../assets/Ceramique/ceramique101.jpg";
 const Ceramique = () => {
   return (
     <div>
@@ -953,6 +959,59 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p> n°95 - Not spring</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag96} alt="Visitors numero 96" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°96 - Dancing pills</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag97} alt="Visitors numero 97" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°97 - Rain dance</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag98} alt="Visitors numero 98" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°98 - Red savana</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag99} alt="Visitors numero 99" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°99 - Initiated</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag100} alt="Visitors numero 100" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°100 - Bones</p>
+        </div>
+        <div className={styles.Image}>
+          <img src={imag101} alt="Visitors numero 101" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°101 - In the green</p>
         </div>
       </div>
 
