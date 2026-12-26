@@ -114,6 +114,11 @@ import imag103 from "../../assets/Ceramique/ceramique103.jpg";
 import imag104 from "../../assets/Ceramique/ceramique104.jpg";
 import imag105 from "../../assets/Ceramique/ceramique105.jpg";
 import imag106 from "../../assets/Ceramique/ceramique106.jpg";
+import imag107 from "../../assets/Ceramique/ceramique107.jpg";
+import imag108 from "../../assets/Ceramique/ceramique108.jpg";
+import imag109 from "../../assets/Ceramique/ceramique109.jpg";
+import imag110 from "../../assets/Ceramique/ceramique110.jpg";
+import imag111 from "../../assets/Ceramique/ceramique111.jpg";
 const Ceramique = () => {
   return (
     <div>
@@ -1034,7 +1039,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p> n°103 - Master 1</p>
+          <p> n°103 - Master I</p>
         </div>
 
         <div className={styles.Image}>
@@ -1043,7 +1048,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p> n°104 - Master 2</p>
+          <p> n°104 - Master II</p>
         </div>
 
         <div className={styles.Image}>
@@ -1052,7 +1057,7 @@ const Ceramique = () => {
         </div>
         <div className={styles.nom}>
           {" "}
-          <p> n°105 - Master 3</p>
+          <p> n°105 - Master III</p>
         </div>
 
         <div className={styles.Image}>
@@ -1062,6 +1067,51 @@ const Ceramique = () => {
         <div className={styles.nom}>
           {" "}
           <p> n°106 - Mat</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag107} alt="Visitors numero 107" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°107 - Queen</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag108} alt="Visitors numero 108" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°108 - Saoul</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag109} alt="Visitors numero 109" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°109 - Holy shroud</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag110} alt="Visitors numero 110" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°110 - Bye bye</p>
+        </div>
+
+        <div className={styles.Image}>
+          <img src={imag111} alt="Visitors numero 111" />
+          <p className={styles.transparentText}> ©Frédéric Guérin</p>
+        </div>
+        <div className={styles.nom}>
+          {" "}
+          <p> n°111 - Quantum</p>
         </div>
       </div>
 
