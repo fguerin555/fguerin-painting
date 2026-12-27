@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.18f0b4b8.js",
+    "main.js": "/fguerin-painting/static/js/main.68ffda28.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -153,13 +153,13 @@
     "static/media/ceramique55.jpg": "/fguerin-painting/static/media/ceramique55.2162c2d6ca33443a0b96.jpg",
     "static/media/visitor 21.jpg": "/fguerin-painting/static/media/visitor 21.d386541cf0195061bffe.jpg",
     "static/media/ceramique23.jpg": "/fguerin-painting/static/media/ceramique23.f1d4e8a8aabed80d0362.jpg",
-    "static/media/ceramique111.jpg": "/fguerin-painting/static/media/ceramique111.741e25300b988032a6fe.jpg",
     "static/media/JeanOuki.jpg": "/fguerin-painting/static/media/JeanOuki.c5fdbd1443002cbbccf4.jpg",
     "static/media/ceramique64.jpg": "/fguerin-painting/static/media/ceramique64.8750e31ddf7a52f74382.jpg",
     "static/media/ceramique52.jpg": "/fguerin-painting/static/media/ceramique52.0097d0b0dc89685cb238.jpg",
     "static/media/ceramique25.jpg": "/fguerin-painting/static/media/ceramique25.4660d54b26a92041db89.jpg",
     "static/media/LaBrace.jpg": "/fguerin-painting/static/media/LaBrace.445d682f902cc8f7a0bb.jpg",
     "static/media/Our Lady of the Roses.jpg": "/fguerin-painting/static/media/Our Lady of the Roses.d3fc4f8a015767bd72b0.jpg",
+    "static/media/ceramique111.jpg": "/fguerin-painting/static/media/ceramique111.f36ca63b537342acf2fc.jpg",
     "static/media/ceramique85.jpg": "/fguerin-painting/static/media/ceramique85.b0a452d3c11234516c82.jpg",
     "static/media/ceramique66.jpg": "/fguerin-painting/static/media/ceramique66.2110ca40a4c040cc2c35.jpg",
     "static/media/NozzeBarbariche.jpg": "/fguerin-painting/static/media/NozzeBarbariche.c09a00b47c6d6a0effcf.jpg",
@@ -317,10 +317,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.18f0b4b8.js.map": "/fguerin-painting/static/js/main.18f0b4b8.js.map"
+    "main.68ffda28.js.map": "/fguerin-painting/static/js/main.68ffda28.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.18f0b4b8.js"
+    "static/js/main.68ffda28.js"
   ]
 }
