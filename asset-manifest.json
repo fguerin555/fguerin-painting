@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/fguerin-painting/static/css/main.439dc3b6.css",
-    "main.js": "/fguerin-painting/static/js/main.68ffda28.js",
+    "main.js": "/fguerin-painting/static/js/main.83584ffb.js",
     "static/media/visitor 56.jpg": "/fguerin-painting/static/media/visitor 56.e3277defb55303315b3f.jpg",
     "static/media/visitor 87.jpg": "/fguerin-painting/static/media/visitor 87.4dffff4a6c8611fb8120.jpg",
     "static/media/visitor 109.jpg": "/fguerin-painting/static/media/visitor 109.f3b1e3d4151271591b91.jpg",
@@ -138,8 +138,8 @@
     "static/media/ceramique39.jpg": "/fguerin-painting/static/media/ceramique39.e40f6a493982b1cc21b6.jpg",
     "static/media/ceramique109.jpg": "/fguerin-painting/static/media/ceramique109.796e63aff86e18d29147.jpg",
     "static/media/Plus.jpg": "/fguerin-painting/static/media/Plus.a32da4c5590ad3368e7e.jpg",
+    "static/media/ceramique60.jpg": "/fguerin-painting/static/media/ceramique60.3752d1e875ebac7bf0d8.jpg",
     "static/media/Roses.jpg": "/fguerin-painting/static/media/Roses.f84691df7d07ce296317.jpg",
-    "static/media/ceramique60.jpg": "/fguerin-painting/static/media/ceramique60.43b3b737ae23ea7e05d3.jpg",
     "static/media/ceramique70.jpg": "/fguerin-painting/static/media/ceramique70.ccfb381bb93ef6702dae.jpg",
     "static/media/ceramique71.jpg": "/fguerin-painting/static/media/ceramique71.1264f743f950c9727995.jpg",
     "static/media/ceramique100.jpg": "/fguerin-painting/static/media/ceramique100.c28eeddbe489dba2353b.jpg",
@@ -317,10 +317,10 @@
     "static/media/MI392.jpg": "/fguerin-painting/static/media/MI392.397380cbb807f13d5a8b.jpg",
     "index.html": "/fguerin-painting/index.html",
     "main.439dc3b6.css.map": "/fguerin-painting/static/css/main.439dc3b6.css.map",
-    "main.68ffda28.js.map": "/fguerin-painting/static/js/main.68ffda28.js.map"
+    "main.83584ffb.js.map": "/fguerin-painting/static/js/main.83584ffb.js.map"
   },
   "entrypoints": [
     "static/css/main.439dc3b6.css",
-    "static/js/main.68ffda28.js"
+    "static/js/main.83584ffb.js"
   ]
 }
